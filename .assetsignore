@@ -1,0 +1,19 @@
+# Files kept in the repository but not uploaded as public website assets.
+
+# Git, tooling and build configuration
+.git
+.gitignore
+.wrangler
+node_modules
+wrangler.jsonc
+wrangler.toml
+.assetsignore
+scripts
+README.md
+
+# Original phone photos (kept in the repo as the source archive).
+# The store loads the optimized WebP versions from assets/webp instead.
+assets/photos
+
+# Source JSON used by the maintenance scripts; the store loads data/products.js at runtime.
+data/products.json

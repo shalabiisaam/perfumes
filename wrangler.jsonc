@@ -1,0 +1,13 @@
+{
+  // Cloudflare Workers static-assets configuration for نَفَحات للعطور.
+  // The site is plain HTML/CSS/JS: Wrangler uploads the files as static assets, no worker script needed.
+  "name": "perfumes",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "./",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "workers_dev": true,
+  "preview_urls": true
+}
